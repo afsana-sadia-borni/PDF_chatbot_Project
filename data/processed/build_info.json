@@ -1,0 +1,7 @@
+{
+ "pdf": "Machine_Learning_Essentials.pdf",
+ "elements": 378,
+ "chunks": 154,
+ "vectors": 269,
+ "embed_model": "sentence-transformers/all-MiniLM-L6-v2"
+}

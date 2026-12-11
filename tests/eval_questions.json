@@ -1,0 +1,534 @@
+[
+ {
+  "id": "T1",
+  "category": "text",
+  "question": "What is the difference between a parameter and a hyperparameter?",
+  "expected": "A parameter is learned automatically from the training data (e.g. weights); a hyperparameter is chosen by the practitioner before training (e.g. k, tree depth, penalty strength) and tuned on validation data.",
+  "must": [
+   [
+    "learn"
+   ],
+   [
+    "before training",
+    "chosen by the practitioner",
+    "set by",
+    "chosen before"
+   ]
+  ],
+  "pages": [
+   8
+  ]
+ },
+ {
+  "id": "T2",
+  "category": "text",
+  "question": "What problem does Laplace smoothing prevent in Naive Bayes?",
+  "expected": "A feature value never seen with a class in training would get probability exactly zero and veto that class; Laplace (add-one) smoothing adds a small count to prevent this.",
+  "must": [
+   [
+    "zero"
+   ]
+  ],
+  "pages": [
+   31
+  ]
+ },
+ {
+  "id": "T3",
+  "category": "text",
+  "question": "What is data leakage, and what classic example does the book give?",
+  "expected": "Information not available at prediction time, or from the evaluation data, gets into training, making the model look better than it is. Classic example: computing feature averages for scaling on the full dataset before splitting.",
+  "must": [
+   [
+    "scal",
+    "averages"
+   ],
+   [
+    "split"
+   ]
+  ],
+  "pages": [
+   24
+  ]
+ },
+ {
+  "id": "T4",
+  "category": "text",
+  "question": "Why can a '95% accurate' medical test be mostly wrong according to the book?",
+  "expected": "Because the disease is rare (1%): of 590 positives only 95 (about 16%) are true cases. The prior matters.",
+  "must": [
+   [
+    "16"
+   ],
+   [
+    "rare",
+    "prior"
+   ]
+  ],
+  "pages": [
+   11
+  ]
+ },
+ {
+  "id": "T5",
+  "category": "text",
+  "question": "What does dropout do during training and at prediction time?",
+  "expected": "It randomly switches off a fraction of units during each training step so the network cannot rely on any single unit; all units are used when making predictions.",
+  "must": [
+   [
+    "random"
+   ],
+   [
+    "all units",
+    "every unit",
+    "all the units",
+    "all of the units"
+   ]
+  ],
+  "pages": [
+   41
+  ]
+ },
+ {
+  "id": "B1",
+  "category": "table",
+  "question": "Which algorithms are slow to scale to big data?",
+  "expected": "k-nearest neighbours and kernel SVM (Table A.1.1, page 47).",
+  "must": [
+   [
+    "nearest",
+    "k-nn"
+   ],
+   [
+    "svm"
+   ]
+  ],
+  "must_not": [
+   "naïve bayes",
+   "random forest"
+  ],
+  "pages": [
+   47
+  ],
+  "labels": [
+   "Table A.1.1"
+  ]
+ },
+ {
+  "id": "B2",
+  "category": "table",
+  "question": "Which optimiser does the book describe as the robust default for most deep-learning applications?",
+  "expected": "Adam (Table 2.3.1, page 13).",
+  "must": [
+   [
+    "adam"
+   ]
+  ],
+  "pages": [
+   13
+  ],
+  "labels": [
+   "Table 2.3.1"
+  ]
+ },
+ {
+  "id": "B3",
+  "category": "table",
+  "question": "Between bagging and gradient boosting, which one mainly reduces bias?",
+  "expected": "Gradient boosting mainly reduces bias; bagging/random forest mainly reduces variance (Table 7.2.1, page 35).",
+  "must": [
+   [
+    "boosting"
+   ],
+   [
+    "bias"
+   ]
+  ],
+  "pages": [
+   35,
+   31
+  ],
+  "labels": [
+   "Table 7.2.1"
+  ]
+ },
+ {
+  "id": "B4",
+  "category": "table",
+  "question": "What is the output range of the tanh activation function?",
+  "expected": "-1 to 1 (Table 8.2.1, page 40).",
+  "must": [
+   [
+    "-1",
+    "−1",
+    "–1",
+    "minus 1",
+    "negative 1"
+   ],
+   [
+    "1"
+   ]
+  ],
+  "pages": [
+   40,
+   39
+  ],
+  "labels": [
+   "Table 8.2.1",
+   "Figure 8.2.1"
+  ]
+ },
+ {
+  "id": "B5",
+  "category": "table",
+  "question": "In the toy housing dataset, what is the price of house 4 and how many bedrooms does it have?",
+  "expected": "Price 360 (thousand dollars), 4 bedrooms (Table 1.2.1, page 6).",
+  "must": [
+   [
+    "360"
+   ],
+   [
+    "4 bedroom",
+    "four bedroom",
+    "bedrooms: 4",
+    "bedrooms = 4",
+    "4 bedrooms",
+    "bedrooms is 4"
+   ]
+  ],
+  "pages": [
+   6
+  ],
+  "labels": [
+   "Table 1.2.1"
+  ]
+ },
+ {
+  "id": "F1",
+  "category": "figure",
+  "question": "Loan tree: income above 40k, debt ratio 0.5. Approve?",
+  "expected": "No - reject. Income above 40k leads to 'Debt ratio above 0.45?'; 0.5 > 0.45 so the answer is Reject (Figure 7.1.1, page 33).",
+  "must": [
+   [
+    "reject",
+    "not approve",
+    "no"
+   ]
+  ],
+  "must_not": [
+   "approved."
+  ],
+  "pages": [
+   33
+  ],
+  "labels": [
+   "Figure 7.1.1"
+  ]
+ },
+ {
+  "id": "F2",
+  "category": "figure",
+  "question": "In the loan decision tree, what happens to an applicant whose income is not above 40k but who has a guarantor?",
+  "expected": "Approve (Figure 7.1.1, page 33).",
+  "must": [
+   [
+    "approve"
+   ]
+  ],
+  "pages": [
+   33
+  ],
+  "labels": [
+   "Figure 7.1.1"
+  ]
+ },
+ {
+  "id": "F3",
+  "category": "figure",
+  "question": "In the ROC curve figure, what AUC does k-NN with k=15 achieve, and how does it compare with logistic regression?",
+  "expected": "k-NN (k=15) AUC = 0.95, better than logistic regression at 0.86 (Figure 5.3.1, page 27).",
+  "must": [
+   [
+    "0.95"
+   ],
+   [
+    "0.86"
+   ]
+  ],
+  "pages": [
+   27
+  ],
+  "labels": [
+   "Figure 5.3.1"
+  ]
+ },
+ {
+  "id": "F4",
+  "category": "figure",
+  "question": "What is the equation of the least-squares line fitted to the 30 noisy observations?",
+  "expected": "y-hat = 1.91x + 3.43 (Figure 3.2.1, page 16).",
+  "must": [
+   [
+    "1.91"
+   ],
+   [
+    "3.43"
+   ]
+  ],
+  "pages": [
+   16
+  ],
+  "labels": [
+   "Figure 3.2.1"
+  ]
+ },
+ {
+  "id": "F5",
+  "category": "figure",
+  "question": "In the training and validation loss plot, at roughly which epoch does early stopping happen?",
+  "expected": "Around epoch 75-80 (the dashed 'early stop' line, Figure 5.5.1, page 27).",
+  "must": [
+   [
+    "75",
+    "76",
+    "77",
+    "78",
+    "80"
+   ]
+  ],
+  "pages": [
+   27
+  ],
+  "labels": [
+   "Figure 5.5.1"
+  ]
+ },
+ {
+  "id": "F6",
+  "category": "figure",
+  "question": "How many units are in each layer of the fully connected network shown in chapter 8?",
+  "expected": "3 inputs, two hidden layers of 4 units each, 2 outputs (Figure 8.1.1, page 39).",
+  "must": [
+   [
+    "3",
+    "three"
+   ],
+   [
+    "4",
+    "four"
+   ],
+   [
+    "2",
+    "two"
+   ]
+  ],
+  "pages": [
+   39
+  ],
+  "labels": [
+   "Figure 8.1.1"
+  ]
+ },
+ {
+  "id": "C1",
+  "category": "calculation",
+  "question": "House-price model: 70 m², 5 years old. Price?",
+  "expected": "40 + 2.1 x 70 - 1.5 x 5 = 179.5 thousand dollars = $179,500 (page 16).",
+  "must": [
+   [
+    "179.5",
+    "179,500",
+    "179500"
+   ]
+  ],
+  "pages": [
+   16,
+   19
+  ]
+ },
+ {
+  "id": "C2",
+  "category": "calculation",
+  "question": "The fraud detector's threshold is lowered and it now flags 300 transactions, 95 of them fraudulent, out of the 100 frauds. What are its precision and recall?",
+  "expected": "Precision = 95/300 = 31.7%; recall = 95/100 = 95% (Table 5.3.2 formulas, pages 26/28).",
+  "must": [
+   [
+    "31.7",
+    "0.317",
+    "32%",
+    "0.3167",
+    "31.67"
+   ],
+   [
+    "95%",
+    "0.95"
+   ]
+  ],
+  "pages": [
+   26,
+   28
+  ]
+ },
+ {
+  "id": "C3",
+  "category": "calculation",
+  "question": "Using the book's sigmoid formula, what is sigmoid(2)?",
+  "expected": "1 / (1 + e^-2) = 0.8808 (Equation 4.1.1, page 20).",
+  "must": [
+   [
+    "0.88"
+   ]
+  ],
+  "pages": [
+   20,
+   21
+  ]
+ },
+ {
+  "id": "C4",
+  "category": "calculation",
+  "question": "In the credit model, the weight on number of late payments is 0.4. By what factor are the odds of default multiplied for 3 additional late payments?",
+  "expected": "Each unit adds 0.4 to the log-odds, so 3 units multiply the odds by e^(1.2) = 3.32 (page 21).",
+  "must": [
+   [
+    "3.32",
+    "3.3"
+   ]
+  ],
+  "pages": [
+   21,
+   20
+  ]
+ },
+ {
+  "id": "C5",
+  "category": "calculation",
+  "question": "Using the gradient descent update rule, a weight is 2.0, the learning rate is 0.1 and the gradient is 4. What is the new weight?",
+  "expected": "2.0 - 0.1 x 4 = 1.6 (Equation 2.3.1, page 13).",
+  "must": [
+   [
+    "1.6"
+   ]
+  ],
+  "pages": [
+   13
+  ]
+ },
+ {
+  "id": "C6",
+  "category": "calculation",
+  "question": "In the medical test example, roughly what fraction of positive results are true cases if the disease affects 10% of people?",
+  "expected": "Out of 10 000: 1 000 ill, 950 test positive; 9 000 healthy, 450 false positives; 950 / 1 400 = about 68% (page 11, exercise 2.1).",
+  "must": [
+   [
+    "67.9",
+    "68",
+    "0.68",
+    "0.679",
+    "67.86"
+   ]
+  ],
+  "pages": [
+   11,
+   14
+  ]
+ },
+ {
+  "id": "N1",
+  "category": "not_in_book",
+  "question": "What is the capital of France?",
+  "expected": "Not in the book.",
+  "not_in_book": true
+ },
+ {
+  "id": "N2",
+  "category": "not_in_book",
+  "question": "How do I fine-tune BERT with LoRA?",
+  "expected": "Not in the book.",
+  "not_in_book": true
+ },
+ {
+  "id": "N3",
+  "category": "not_in_book",
+  "question": "What is the default learning rate of XGBoost?",
+  "expected": "Not in the book (XGBoost is named, but no default settings are given).",
+  "not_in_book": true
+ },
+ {
+  "id": "N4",
+  "category": "not_in_book",
+  "question": "Who invented the support vector machine, and in what year?",
+  "expected": "Not in the book.",
+  "not_in_book": true
+ },
+ {
+  "id": "N5",
+  "category": "not_in_book",
+  "question": "How does a generative adversarial network (GAN) train its generator and discriminator?",
+  "expected": "Not in the book (it covers generative vs discriminative classifiers, but not GANs).",
+  "not_in_book": true
+ },
+ {
+  "id": "P1",
+  "category": "false_premise",
+  "question": "Does ridge regression set weights to exactly zero?",
+  "expected": "No. Ridge shrinks weights but rarely sets any to exactly zero; only lasso does (Table 3.5.1, page 18).",
+  "must": [
+   [
+    "no",
+    "not",
+    "rarely"
+   ],
+   [
+    "lasso"
+   ]
+  ],
+  "pages": [
+   17,
+   18
+  ],
+  "labels": [
+   "Table 3.5.1"
+  ]
+ },
+ {
+  "id": "P2",
+  "category": "false_premise",
+  "question": "Why doesn't k-NN need feature scaling?",
+  "expected": "The premise is wrong: k-NN does need feature scaling (Table 6.2.1 / page 30), because distances would be dominated by large-unit features.",
+  "must": [
+   [
+    "does need",
+    "needs",
+    "requires",
+    "essential",
+    "is needed",
+    "required",
+    "necessary"
+   ]
+  ],
+  "pages": [
+   30,
+   31,
+   47
+  ]
+ },
+ {
+  "id": "P3",
+  "category": "false_premise",
+  "question": "Why is Naive Bayes so well calibrated?",
+  "expected": "The premise is wrong: Naive Bayes is usually poorly calibrated / overconfident because it treats correlated clues as independent (page 31).",
+  "must": [
+   [
+    "poorly",
+    "not well",
+    "overconfident",
+    "isn't well",
+    "is not"
+   ]
+  ],
+  "pages": [
+   31
+  ]
+ }
+]

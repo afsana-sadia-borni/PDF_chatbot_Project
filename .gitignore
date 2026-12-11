@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.qodo/
+# embedding model is downloaded automatically on first run (~90 MB)
+data/models/
+tests/eval_results_partial.json
+# duplicate of data/Machine_Learning_Essentials.pdf
+/Machine_Learning_Essentials.pdf
+# chat history saved by the web page (personal, not part of the project)
+data/history/
+.vscode/

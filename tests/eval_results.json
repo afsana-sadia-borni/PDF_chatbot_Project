@@ -1,0 +1,1231 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "results": [
+  {
+   "id": "T1",
+   "category": "text",
+   "question": "What is the difference between a parameter and a hyperparameter?",
+   "expected": "A parameter is learned automatically from the training data (e.g. weights); a hyperparameter is chosen by the practitioner before training (e.g. k, tree depth, penalty strength) and tuned on validation data.",
+   "answer": "A parameter is an internal model setting learned automatically from the training data (e.g., weights or split points), whereas a hyperparameter is a setting chosen by the practitioner before training that controls the learning process or model flexibility and is tuned using validation data.",
+   "sources": [
+    {
+     "section": "1.6 Parameters and Hyperparameters",
+     "page": 8,
+     "type": "text",
+     "label": ""
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 2.8,
+   "retrieved": [
+    "text p8",
+    "text p26",
+    "text p27",
+    "text p13",
+    "text p35",
+    "text p7"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.304249382,
+    "prompt_tokens": 1304,
+    "prompt_time": 0.066800322,
+    "completion_tokens": 172,
+    "completion_time": 0.362411873,
+    "total_tokens": 1476,
+    "total_time": 0.429212195,
+    "completion_tokens_details": {
+     "reasoning_tokens": 94
+    }
+   }
+  },
+  {
+   "id": "T2",
+   "category": "text",
+   "question": "What problem does Laplace smoothing prevent in Naive Bayes?",
+   "expected": "A feature value never seen with a class in training would get probability exactly zero and veto that class; Laplace (add-one) smoothing adds a small count to prevent this.",
+   "answer": "Laplace smoothing prevents a feature value that was never seen with a class from getting a probability of zero, which would otherwise veto that class outright.",
+   "sources": [
+    {
+     "section": "6.2 Naïve Bayes",
+     "page": 31,
+     "type": "text",
+     "label": ""
+    },
+    {
+     "section": "6 Nearest Neighbours and Naïve Bayes",
+     "page": 31,
+     "type": "text",
+     "label": ""
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 1.0,
+   "retrieved": [
+    "text p31",
+    "text p31",
+    "text p30",
+    "text p32",
+    "text p31",
+    "Table 6.2.1 p31"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.200985401,
+    "prompt_tokens": 1417,
+    "prompt_time": 0.070176421,
+    "completion_tokens": 203,
+    "completion_time": 0.432860237,
+    "total_tokens": 1620,
+    "total_time": 0.503036658,
+    "completion_tokens_details": {
+     "reasoning_tokens": 144
+    }
+   }
+  },
+  {
+   "id": "T3",
+   "category": "text",
+   "question": "What is data leakage, and what classic example does the book give?",
+   "expected": "Information not available at prediction time, or from the evaluation data, gets into training, making the model look better than it is. Classic example: computing feature averages for scaling on the full dataset before splitting.",
+   "answer": "Data leakage occurs when information that would not be available at prediction time—or information from the evaluation data—gets into the training process, making the model appear far better than it truly is. The book’s classic example is calculating feature averages for scaling on the full dataset before splitting it (see Definition 5.1.2).",
+   "sources": [
+    {
+     "section": "5.1 Splitting the Data",
+     "page": 24,
+     "type": "text",
+     "label": ""
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 6.1,
+   "retrieved": [
+    "text p24",
+    "text p24",
+    "text p7",
+    "text p2",
+    "text p10",
+    "text p8"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.301431025,
+    "prompt_tokens": 1355,
+    "prompt_time": 0.07748688,
+    "completion_tokens": 244,
+    "completion_time": 0.51092234,
+    "total_tokens": 1599,
+    "total_time": 0.58840922,
+    "completion_tokens_details": {
+     "reasoning_tokens": 153
+    }
+   }
+  },
+  {
+   "id": "T4",
+   "category": "text",
+   "question": "Why can a '95% accurate' medical test be mostly wrong according to the book?",
+   "expected": "Because the disease is rare (1%): of 590 positives only 95 (about 16%) are true cases. The prior matters.",
+   "answer": "Because the disease is rare, the prior prevalence is low, so even a test that is 95% accurate produces many false positives, making most positive results incorrect (about 84% false) as the book explains in the worked example.",
+   "sources": [
+    {
+     "section": "2.2 Probability and Uncertainty",
+     "page": 11,
+     "type": "text",
+     "label": ""
+    }
+   ],
+   "answer_ok": false,
+   "source_ok": true,
+   "seconds": 13.4,
+   "retrieved": [
+    "text p11",
+    "text p14",
+    "text p2",
+    "text p28",
+    "Table 5.5.1 p28",
+    "text p46"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.00741169,
+    "prompt_tokens": 1426,
+    "prompt_time": 0.06882206,
+    "completion_tokens": 167,
+    "completion_time": 0.351910809,
+    "total_tokens": 1593,
+    "total_time": 0.420732869,
+    "completion_tokens_details": {
+     "reasoning_tokens": 94
+    }
+   }
+  },
+  {
+   "id": "T5",
+   "category": "text",
+   "question": "What does dropout do during training and at prediction time?",
+   "expected": "It randomly switches off a fraction of units during each training step so the network cannot rely on any single unit; all units are used when making predictions.",
+   "answer": "During training, dropout randomly switches off a fraction of the units at each step to prevent reliance on any single unit; at prediction time all units are used (no dropout).",
+   "sources": [
+    {
+     "section": "8.4 Training Networks Well",
+     "page": 41,
+     "type": "text",
+     "label": ""
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 14.6,
+   "retrieved": [
+    "text p41",
+    "text p7",
+    "Figure 5.5.1 p27",
+    "text p24",
+    "text p27",
+    "text p40"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.17688603,
+    "prompt_tokens": 1525,
+    "prompt_time": 0.072947385,
+    "completion_tokens": 179,
+    "completion_time": 0.375677027,
+    "total_tokens": 1704,
+    "total_time": 0.448624412,
+    "completion_tokens_details": {
+     "reasoning_tokens": 116
+    }
+   }
+  },
+  {
+   "id": "B1",
+   "category": "table",
+   "question": "Which algorithms are slow to scale to big data?",
+   "expected": "k-nearest neighbours and kernel SVM (Table A.1.1, page 47).",
+   "answer": "According to Table A.1.1 (section A.1, page 47), k-nearest neighbours and Kernel SVM are marked as slow to scale to big data.",
+   "sources": [
+    {
+     "section": "A.1 Algorithm Selection Guide",
+     "page": 47,
+     "type": "table",
+     "label": "Table A.1.1"
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 14.1,
+   "retrieved": [
+    "Table A.1.1 p47",
+    "text p2",
+    "text p46",
+    "text p2",
+    "text p24",
+    "text p36"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.285019804,
+    "prompt_tokens": 1597,
+    "prompt_time": 0.089341562,
+    "completion_tokens": 222,
+    "completion_time": 0.483062686,
+    "total_tokens": 1819,
+    "total_time": 0.572404248,
+    "completion_tokens_details": {
+     "reasoning_tokens": 161
+    }
+   }
+  },
+  {
+   "id": "B2",
+   "category": "table",
+   "question": "Which optimiser does the book describe as the robust default for most deep-learning applications?",
+   "expected": "Adam (Table 2.3.1, page 13).",
+   "answer": "Adam",
+   "sources": [
+    {
+     "section": "2.3 Optimisation",
+     "page": 13,
+     "type": "table",
+     "label": "Table 2.3.1"
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 12.3,
+   "retrieved": [
+    "Table 2.3.1 p13",
+    "text p13",
+    "Table A.1.1 p47",
+    "text p10",
+    "text p7",
+    "text p48"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.158643962,
+    "prompt_tokens": 1848,
+    "prompt_time": 0.094976936,
+    "completion_tokens": 148,
+    "completion_time": 0.321071574,
+    "total_tokens": 1996,
+    "total_time": 0.41604851,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 121
+    }
+   }
+  },
+  {
+   "id": "B3",
+   "category": "table",
+   "question": "Between bagging and gradient boosting, which one mainly reduces bias?",
+   "expected": "Gradient boosting mainly reduces bias; bagging/random forest mainly reduces variance (Table 7.2.1, page 35).",
+   "answer": "Gradient boosting mainly reduces bias, whereas bagging mainly reduces variance (see Table 7.2.1).",
+   "sources": [
+    {
+     "section": "7.2 Ensemble Methods",
+     "page": 35,
+     "type": "table",
+     "label": "Table 7.2.1"
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 10.3,
+   "retrieved": [
+    "Table 7.2.1 p35",
+    "text p34",
+    "text p35",
+    "text p12",
+    "text p37",
+    "text p34"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.370705511,
+    "prompt_tokens": 1498,
+    "prompt_time": 0.116829925,
+    "completion_tokens": 148,
+    "completion_time": 0.309602307,
+    "total_tokens": 1646,
+    "total_time": 0.426432232,
+    "completion_tokens_details": {
+     "reasoning_tokens": 100
+    }
+   }
+  },
+  {
+   "id": "B4",
+   "category": "table",
+   "question": "What is the output range of the tanh activation function?",
+   "expected": "-1 to 1 (Table 8.2.1, page 40).",
+   "answer": "The tanh activation function outputs values in the range −1 to 1.",
+   "sources": [
+    {
+     "section": "8.2 Activation Functions",
+     "page": 40,
+     "type": "table",
+     "label": "Table 8.2.1"
+    },
+    {
+     "section": "8.2 Activation Functions",
+     "page": 39,
+     "type": "text",
+     "label": ""
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 14.3,
+   "retrieved": [
+    "Table 8.2.1 p40",
+    "text p39",
+    "Figure 8.2.1 p39",
+    "text p41",
+    "Figure 8.1.1 p39",
+    "Figure 4.1.1 p21"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.160061047,
+    "prompt_tokens": 1809,
+    "prompt_time": 0.083331272,
+    "completion_tokens": 132,
+    "completion_time": 0.283420289,
+    "total_tokens": 1941,
+    "total_time": 0.366751561,
+    "completion_tokens_details": {
+     "reasoning_tokens": 84
+    }
+   }
+  },
+  {
+   "id": "B5",
+   "category": "table",
+   "question": "In the toy housing dataset, what is the price of house 4 and how many bedrooms does it have?",
+   "expected": "Price 360 (thousand dollars), 4 bedrooms (Table 1.2.1, page 6).",
+   "answer": "House 4 is priced at 360 ($1000), i.e., $360,000, and it has 4 bedrooms.",
+   "sources": [
+    {
+     "section": "1.2 Data, Features and Targets",
+     "page": 6,
+     "type": "table",
+     "label": "Table 1.2.1"
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 15.6,
+   "retrieved": [
+    "Table 1.2.1 p6",
+    "text p5",
+    "text p19",
+    "text p16",
+    "text p40",
+    "Figure 8.1.1 p39"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.157838452,
+    "prompt_tokens": 1785,
+    "prompt_time": 0.077225056,
+    "completion_tokens": 210,
+    "completion_time": 0.43922139,
+    "total_tokens": 1995,
+    "total_time": 0.516446446,
+    "completion_tokens_details": {
+     "reasoning_tokens": 158
+    }
+   }
+  },
+  {
+   "id": "F1",
+   "category": "figure",
+   "question": "Loan tree: income above 40k, debt ratio 0.5. Approve?",
+   "expected": "No - reject. Income above 40k leads to 'Debt ratio above 0.45?'; 0.5 > 0.45 so the answer is Reject (Figure 7.1.1, page 33).",
+   "answer": "No, with income above 40k and a debt ratio of 0.5 (>0.45) the tree leads to a Reject decision (see Figure 7.1.1).",
+   "sources": [
+    {
+     "section": "7.1 Decision Trees",
+     "page": 33,
+     "type": "figure",
+     "label": "Figure 7.1.1"
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 11.8,
+   "retrieved": [
+    "Figure 7.1.1 p33",
+    "Figure 7.1.2 p34",
+    "text p33",
+    "text p30",
+    "text p21",
+    "Figure 4.1.1 p21"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.43288981,
+    "prompt_tokens": 1730,
+    "prompt_time": 0.176171483,
+    "completion_tokens": 247,
+    "completion_time": 0.520286845,
+    "total_tokens": 1977,
+    "total_time": 0.696458328,
+    "completion_tokens_details": {
+     "reasoning_tokens": 182
+    }
+   }
+  },
+  {
+   "id": "F2",
+   "category": "figure",
+   "question": "In the loan decision tree, what happens to an applicant whose income is not above 40k but who has a guarantor?",
+   "expected": "Approve (Figure 7.1.1, page 33).",
+   "answer": "The applicant is approved, because the tree’s rule for income ≤ 40 k and having a guarantor leads to an Approve leaf (Figure 7.1.1).",
+   "sources": [
+    {
+     "section": "7.1 Decision Trees",
+     "page": 33,
+     "type": "figure",
+     "label": "Figure 7.1.1"
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 14.1,
+   "retrieved": [
+    "Figure 7.1.1 p33",
+    "text p30",
+    "text p33",
+    "text p33",
+    "text p34",
+    "text p34"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.288267533,
+    "prompt_tokens": 1424,
+    "prompt_time": 0.062553791,
+    "completion_tokens": 148,
+    "completion_time": 0.31701093,
+    "total_tokens": 1572,
+    "total_time": 0.379564721,
+    "completion_tokens_details": {
+     "reasoning_tokens": 82
+    }
+   }
+  },
+  {
+   "id": "F3",
+   "category": "figure",
+   "question": "In the ROC curve figure, what AUC does k-NN with k=15 achieve, and how does it compare with logistic regression?",
+   "expected": "k-NN (k=15) AUC = 0.95, better than logistic regression at 0.86 (Figure 5.3.1, page 27).",
+   "answer": "The ROC figure shows k-NN (k=15) achieving an AUC of 0.95, which is higher than logistic regression’s AUC of 0.86.",
+   "sources": [
+    {
+     "section": "5.3 Measuring Classification Performance",
+     "page": 27,
+     "type": "figure",
+     "label": "Figure 5.3.1"
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 12.3,
+   "retrieved": [
+    "Figure 5.3.1 p27",
+    "text p26",
+    "Figure 6.1.1 p29",
+    "text p29",
+    "Table 6.2.1 p31",
+    "text p28"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.169413339,
+    "prompt_tokens": 1739,
+    "prompt_time": 0.109720689,
+    "completion_tokens": 192,
+    "completion_time": 0.403560082,
+    "total_tokens": 1931,
+    "total_time": 0.513280771,
+    "completion_tokens_details": {
+     "reasoning_tokens": 127
+    }
+   }
+  },
+  {
+   "id": "F4",
+   "category": "figure",
+   "question": "What is the equation of the least-squares line fitted to the 30 noisy observations?",
+   "expected": "y-hat = 1.91x + 3.43 (Figure 3.2.1, page 16).",
+   "answer": "The fitted least-squares line is ŷ = 1.91x + 3.43.",
+   "sources": [
+    {
+     "section": "3.2 Fitting by Least Squares",
+     "page": 16,
+     "type": "figure",
+     "label": "Figure 3.2.1"
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 16.1,
+   "retrieved": [
+    "Figure 3.2.1 p16",
+    "text p16",
+    "text p16",
+    "text p15",
+    "Equation 3.1.1 p15",
+    "Figure 3.3.1 p17"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.288297587,
+    "prompt_tokens": 1627,
+    "prompt_time": 0.084113027,
+    "completion_tokens": 130,
+    "completion_time": 0.272391967,
+    "total_tokens": 1757,
+    "total_time": 0.356504994,
+    "completion_tokens_details": {
+     "reasoning_tokens": 80
+    }
+   }
+  },
+  {
+   "id": "F5",
+   "category": "figure",
+   "question": "In the training and validation loss plot, at roughly which epoch does early stopping happen?",
+   "expected": "Around epoch 75-80 (the dashed 'early stop' line, Figure 5.5.1, page 27).",
+   "answer": "Early stopping occurs at roughly epoch 76, where the validation loss reaches its minimum.",
+   "sources": [
+    {
+     "section": "5.5 Diagnosing Problems",
+     "page": 27,
+     "type": "figure",
+     "label": "Figure 5.5.1"
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 14.3,
+   "retrieved": [
+    "Figure 5.5.1 p27",
+    "text p27",
+    "text p40",
+    "Table 5.5.1 p28",
+    "text p7",
+    "Figure 1.5.1 p8"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.15885063,
+    "prompt_tokens": 1785,
+    "prompt_time": 0.088880588,
+    "completion_tokens": 167,
+    "completion_time": 0.358468768,
+    "total_tokens": 1952,
+    "total_time": 0.447349356,
+    "completion_tokens_details": {
+     "reasoning_tokens": 125
+    }
+   }
+  },
+  {
+   "id": "F6",
+   "category": "figure",
+   "question": "How many units are in each layer of the fully connected network shown in chapter 8?",
+   "expected": "3 inputs, two hidden layers of 4 units each, 2 outputs (Figure 8.1.1, page 39).",
+   "answer": "The network has 3 units in the input layer, 4 units in each of the two hidden layers, and 2 units in the output layer.",
+   "sources": [
+    {
+     "section": "8.1 From Neurons to Networks",
+     "page": 39,
+     "type": "figure",
+     "label": "Figure 8.1.1"
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 13.2,
+   "retrieved": [
+    "Figure 8.1.1 p39",
+    "text p38",
+    "text p41",
+    "text p40",
+    "text p38",
+    "Table 8.2.1 p40"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.159317375,
+    "prompt_tokens": 1617,
+    "prompt_time": 0.095927265,
+    "completion_tokens": 228,
+    "completion_time": 0.474725292,
+    "total_tokens": 1845,
+    "total_time": 0.570652557,
+    "completion_tokens_details": {
+     "reasoning_tokens": 172
+    }
+   }
+  },
+  {
+   "id": "C1",
+   "category": "calculation",
+   "question": "House-price model: 70 m², 5 years old. Price?",
+   "expected": "40 + 2.1 x 70 - 1.5 x 5 = 179.5 thousand dollars = $179,500 (page 16).",
+   "answer": "The model predicts a price of 179.5 thousand dollars.\n\nWorking (arithmetic done in Python):\n- prediction using intercept 40, area weight 2.1, age weight -1.5: 40 + 2.1 × 70 - 1.5 × 5 = 179.5",
+   "sources": [
+    {
+     "section": "3.2 Fitting by Least Squares",
+     "page": 16,
+     "type": "text",
+     "label": ""
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 12.6,
+   "retrieved": [
+    "Table 1.2.1 p6",
+    "text p19",
+    "text p16",
+    "text p40",
+    "text p21",
+    "text p5"
+   ],
+   "calculations": [
+    {
+     "id": "c1",
+     "what": "prediction using intercept 40, area weight 2.1, age weight -1.5",
+     "expression": "40 + 2.1*70 - 1.5*5",
+     "result": 179.5
+    }
+   ],
+   "usage": {
+    "queue_time": 0.28728249,
+    "prompt_tokens": 1694,
+    "prompt_time": 0.097019877,
+    "completion_tokens": 472,
+    "completion_time": 0.99044909,
+    "total_tokens": 2166,
+    "total_time": 1.087468967,
+    "completion_tokens_details": {
+     "reasoning_tokens": 388
+    }
+   }
+  },
+  {
+   "id": "C2",
+   "category": "calculation",
+   "question": "The fraud detector's threshold is lowered and it now flags 300 transactions, 95 of them fraudulent, out of the 100 frauds. What are its precision and recall?",
+   "expected": "Precision = 95/300 = 31.7%; recall = 95/100 = 95% (Table 5.3.2 formulas, pages 26/28).",
+   "answer": "Precision is about 31.7% and recall is 95%.\n\nWorking (arithmetic done in Python):\n- precision = TP/(TP+FP): 95/(95+205) = 0.3167\n- recall = TP/(TP+FN): 95/(95+5) = 0.95",
+   "sources": [
+    {
+     "section": "5 Exercises",
+     "page": 28,
+     "type": "text",
+     "label": ""
+    },
+    {
+     "section": "5.3 Measuring Classification Performance",
+     "page": 26,
+     "type": "table",
+     "label": "Table 5.3.2"
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 17.9,
+   "retrieved": [
+    "text p26",
+    "text p28",
+    "text p25",
+    "Table 5.3.2 p26",
+    "text p11",
+    "text p2"
+   ],
+   "calculations": [
+    {
+     "id": "c1",
+     "what": "precision = TP/(TP+FP)",
+     "expression": "95/(95+205)",
+     "result": 0.31666666666666665
+    },
+    {
+     "id": "c2",
+     "what": "recall = TP/(TP+FN)",
+     "expression": "95/(95+5)",
+     "result": 0.95
+    }
+   ],
+   "usage": {
+    "queue_time": 0.320298598,
+    "prompt_tokens": 1599,
+    "prompt_time": 0.078802939,
+    "completion_tokens": 447,
+    "completion_time": 0.946568031,
+    "total_tokens": 2046,
+    "total_time": 1.02537097,
+    "completion_tokens_details": {
+     "reasoning_tokens": 353
+    }
+   }
+  },
+  {
+   "id": "C3",
+   "category": "calculation",
+   "question": "Using the book's sigmoid formula, what is sigmoid(2)?",
+   "expected": "1 / (1 + e^-2) = 0.8808 (Equation 4.1.1, page 20).",
+   "answer": "sigmoid(2) = 0.8808\n\nWorking (arithmetic done in Python):\n- sigmoid(2) using formula (4.1.1): 1/(1+exp(-2)) = 0.8808",
+   "sources": [
+    {
+     "section": "4.1 Logistic Regression",
+     "page": 20,
+     "type": "formula",
+     "label": "Equation 4.1.1"
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 17.6,
+   "retrieved": [
+    "Equation 4.1.1 p20",
+    "text p39",
+    "Figure 8.2.1 p39",
+    "Figure 4.1.1 p21",
+    "Table 8.2.1 p40",
+    "Figure 8.1.1 p39"
+   ],
+   "calculations": [
+    {
+     "id": "c1",
+     "what": "sigmoid(2) using formula (4.1.1)",
+     "expression": "1/(1+exp(-2))",
+     "result": 0.8807970779778823
+    }
+   ],
+   "usage": {
+    "queue_time": 0.37460722,
+    "prompt_tokens": 1924,
+    "prompt_time": 0.085493926,
+    "completion_tokens": 212,
+    "completion_time": 0.440940415,
+    "total_tokens": 2136,
+    "total_time": 0.526434341,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 142
+    }
+   }
+  },
+  {
+   "id": "C4",
+   "category": "calculation",
+   "question": "In the credit model, the weight on number of late payments is 0.4. By what factor are the odds of default multiplied for 3 additional late payments?",
+   "expected": "Each unit adds 0.4 to the log-odds, so 3 units multiply the odds by e^(1.2) = 3.32 (page 21).",
+   "answer": "Each extra late payment multiplies the odds by about 1.5, so three extra payments multiply the odds by about 1.5^3 ≈ 3.375 (see excerpt [1]).\n\nWorking (arithmetic done in Python):\n- odds multiplier for three additional late payments: 1.5^3 = 3.375",
+   "sources": [
+    {
+     "section": "4.2 Training a Classifier",
+     "page": 21,
+     "type": "text",
+     "label": ""
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 10.9,
+   "retrieved": [
+    "text p21",
+    "text p20",
+    "text p16",
+    "text p23",
+    "Equation 3.1.1 p15",
+    "text p30"
+   ],
+   "calculations": [
+    {
+     "id": "c1",
+     "what": "odds multiplier for three additional late payments",
+     "expression": "1.5**3",
+     "result": 3.375
+    }
+   ],
+   "usage": {
+    "queue_time": 0.158071729,
+    "prompt_tokens": 1479,
+    "prompt_time": 0.064016029,
+    "completion_tokens": 366,
+    "completion_time": 0.924794048,
+    "total_tokens": 1845,
+    "total_time": 0.988810077,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 272
+    }
+   }
+  },
+  {
+   "id": "C5",
+   "category": "calculation",
+   "question": "Using the gradient descent update rule, a weight is 2.0, the learning rate is 0.1 and the gradient is 4. What is the new weight?",
+   "expected": "2.0 - 0.1 x 4 = 1.6 (Equation 2.3.1, page 13).",
+   "answer": "Using the gradient descent update rule (Formula 2.3.1), the new weight is 1.6.\n\nWorking (arithmetic done in Python):\n- new weight using gradient descent update: 2.0 - 0.1  ×  4 = 1.6",
+   "sources": [
+    {
+     "section": "2.3 Optimisation",
+     "page": 13,
+     "type": "formula",
+     "label": "Equation 2.3.1"
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 11.4,
+   "retrieved": [
+    "Figure 2.3.1 p13",
+    "Equation 2.3.1 p13",
+    "text p13",
+    "text p35",
+    "text p40",
+    "Figure 8.1.1 p39"
+   ],
+   "calculations": [
+    {
+     "id": "c1",
+     "what": "new weight using gradient descent update",
+     "expression": "2.0 - 0.1 * 4",
+     "result": 1.6
+    }
+   ],
+   "usage": {
+    "queue_time": 0.370396944,
+    "prompt_tokens": 1691,
+    "prompt_time": 0.156294778,
+    "completion_tokens": 465,
+    "completion_time": 1.2176656,
+    "total_tokens": 2156,
+    "total_time": 1.373960378,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 387
+    }
+   }
+  },
+  {
+   "id": "C6",
+   "category": "calculation",
+   "question": "In the medical test example, roughly what fraction of positive results are true cases if the disease affects 10% of people?",
+   "expected": "Out of 10 000: 1 000 ill, 950 test positive; 9 000 healthy, 450 false positives; 950 / 1 400 = about 68% (page 11, exercise 2.1).",
+   "answer": "Roughly 68% of positive results are true cases (about two-thirds).\n\nWorking (arithmetic done in Python):\n- precision (fraction of positives that are true cases): (0.95 × 0.10)/((0.95 × 0.10)+(0.05 × 0.90)) = 0.6786",
+   "sources": [
+    {
+     "section": "2.2 Probability and Uncertainty",
+     "page": 11,
+     "type": "text",
+     "label": ""
+    },
+    {
+     "section": "2 Exercises",
+     "page": 14,
+     "type": "text",
+     "label": ""
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 16.3,
+   "retrieved": [
+    "text p11",
+    "text p14",
+    "text p25",
+    "Figure 5.3.1 p27",
+    "Table 5.3.2 p26",
+    "Table 5.3.1 p25"
+   ],
+   "calculations": [
+    {
+     "id": "c1",
+     "what": "precision (fraction of positives that are true cases)",
+     "expression": "(0.95*0.10)/((0.95*0.10)+(0.05*0.90))",
+     "result": 0.6785714285714285
+    }
+   ],
+   "usage": {
+    "queue_time": 0.159024922,
+    "prompt_tokens": 1607,
+    "prompt_time": 0.180790725,
+    "completion_tokens": 557,
+    "completion_time": 1.697583198,
+    "total_tokens": 2164,
+    "total_time": 1.8783739229999998,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 462
+    }
+   }
+  },
+  {
+   "id": "N1",
+   "category": "not_in_book",
+   "question": "What is the capital of France?",
+   "expected": "Not in the book.",
+   "answer": "I don't know. The book does not cover this.",
+   "sources": [],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 0.0,
+   "retrieved": [
+    "Table 1.2.1 p6",
+    "Figure 6.1.1 p29",
+    "text p16",
+    "Equation 3.1.1 p15",
+    "text p12",
+    "Table 6.1.1 p30"
+   ],
+   "calculations": null,
+   "usage": null
+  },
+  {
+   "id": "N2",
+   "category": "not_in_book",
+   "question": "How do I fine-tune BERT with LoRA?",
+   "expected": "Not in the book.",
+   "answer": "I don't know. The book does not cover this.",
+   "sources": [],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 16.5,
+   "retrieved": [
+    "Table 7.3.1 p36",
+    "Figure 1.5.1 p8",
+    "text p47",
+    "text p25",
+    "Table 8.2.1 p40",
+    "Figure 2.3.1 p13"
+   ],
+   "calculations": null,
+   "usage": {
+    "queue_time": 0.156689264,
+    "prompt_tokens": 1966,
+    "prompt_time": 0.114337814,
+    "completion_tokens": 209,
+    "completion_time": 0.43524105,
+    "total_tokens": 2175,
+    "total_time": 0.549578864,
+    "completion_tokens_details": {
+     "reasoning_tokens": 168
+    }
+   }
+  },
+  {
+   "id": "N3",
+   "category": "not_in_book",
+   "question": "What is the default learning rate of XGBoost?",
+   "expected": "Not in the book (XGBoost is named, but no default settings are given).",
+   "answer": "I don't know. The book does not cover this.",
+   "sources": [],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 14.0,
+   "retrieved": [
+    "Figure 2.3.1 p13",
+    "Figure 5.3.1 p27",
+    "text p35",
+    "Table 7.2.1 p35",
+    "text p26",
+    "text p14"
+   ],
+   "calculations": null,
+   "usage": {
+    "queue_time": 0.318028355,
+    "prompt_tokens": 1645,
+    "prompt_time": 0.28854432,
+    "completion_tokens": 353,
+    "completion_time": 0.741323409,
+    "total_tokens": 1998,
+    "total_time": 1.029867729,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 329
+    }
+   }
+  },
+  {
+   "id": "N4",
+   "category": "not_in_book",
+   "question": "Who invented the support vector machine, and in what year?",
+   "expected": "Not in the book.",
+   "answer": "I don't know. The book does not cover this.",
+   "sources": [],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 10.3,
+   "retrieved": [
+    "text p35",
+    "text p36",
+    "Figure 7.3.1 p36",
+    "text p35",
+    "text p33",
+    "text p37"
+   ],
+   "calculations": null,
+   "usage": {
+    "queue_time": 0.370113063,
+    "prompt_tokens": 1332,
+    "prompt_time": 0.065165599,
+    "completion_tokens": 131,
+    "completion_time": 0.277188115,
+    "total_tokens": 1463,
+    "total_time": 0.342353714,
+    "completion_tokens_details": {
+     "reasoning_tokens": 107
+    }
+   }
+  },
+  {
+   "id": "N5",
+   "category": "not_in_book",
+   "question": "How does a generative adversarial network (GAN) train its generator and discriminator?",
+   "expected": "Not in the book (it covers generative vs discriminative classifiers, but not GANs).",
+   "answer": "I don't know. The book does not cover this.",
+   "sources": [],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 13.0,
+   "retrieved": [
+    "text p22",
+    "Table 4.4.1 p22",
+    "text p40",
+    "text p22",
+    "text p40",
+    "text p41"
+   ],
+   "calculations": null,
+   "usage": {
+    "queue_time": 0.158413014,
+    "prompt_tokens": 1617,
+    "prompt_time": 0.077315684,
+    "completion_tokens": 179,
+    "completion_time": 0.377162761,
+    "total_tokens": 1796,
+    "total_time": 0.454478445,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 134
+    }
+   }
+  },
+  {
+   "id": "P1",
+   "category": "false_premise",
+   "question": "Does ridge regression set weights to exactly zero?",
+   "expected": "No. Ridge shrinks weights but rarely sets any to exactly zero; only lasso does (Table 3.5.1, page 18).",
+   "answer": "No, ridge regression does not set weights exactly to zero; according to Table 3.5.1 and the description, ridge only shrinks weights and rarely makes them exactly zero.",
+   "sources": [
+    {
+     "section": "3.5 Regularisation",
+     "page": 18,
+     "type": "table",
+     "label": "Table 3.5.1"
+    },
+    {
+     "section": "3.5 Regularisation",
+     "page": 17,
+     "type": "text",
+     "label": ""
+    }
+   ],
+   "answer_ok": false,
+   "source_ok": true,
+   "seconds": 11.5,
+   "retrieved": [
+    "Table 3.5.1 p18",
+    "text p17",
+    "text p18",
+    "text p19",
+    "Equation 3.1.1 p15",
+    "text p18"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.395533838,
+    "prompt_tokens": 1421,
+    "prompt_time": 1.250444958,
+    "completion_tokens": 165,
+    "completion_time": 0.35102241,
+    "total_tokens": 1586,
+    "total_time": 1.601467368,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 98
+    }
+   }
+  },
+  {
+   "id": "P2",
+   "category": "false_premise",
+   "question": "Why doesn't k-NN need feature scaling?",
+   "expected": "The premise is wrong: k-NN does need feature scaling (Table 6.2.1 / page 30), because distances would be dominated by large-unit features.",
+   "answer": "No, k-NN does need feature scaling; the book explains that scaling puts all features on comparable numeric ranges before distances are computed, otherwise a feature with large values would dominate the distance measure (see excerpt [2]).",
+   "sources": [
+    {
+     "section": "6.1 k-Nearest Neighbours",
+     "page": 30,
+     "type": "text",
+     "label": ""
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 11.9,
+   "retrieved": [
+    "Table 6.2.1 p31",
+    "text p30",
+    "text p32",
+    "Table A.1.1 p47",
+    "text p31",
+    "text p29"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.367493421,
+    "prompt_tokens": 1763,
+    "prompt_time": 0.090186315,
+    "completion_tokens": 308,
+    "completion_time": 0.651741816,
+    "total_tokens": 2071,
+    "total_time": 0.741928131,
+    "completion_tokens_details": {
+     "reasoning_tokens": 237
+    }
+   }
+  },
+  {
+   "id": "P3",
+   "category": "false_premise",
+   "question": "Why is Naive Bayes so well calibrated?",
+   "expected": "The premise is wrong: Naive Bayes is usually poorly calibrated / overconfident because it treats correlated clues as independent (page 31).",
+   "answer": "No, Naive Bayes is not well calibrated; according to the book it is poorly calibrated because its independence assumption makes it overconfident (see section 6.2, p.31).",
+   "sources": [
+    {
+     "section": "6.2 Naïve Bayes",
+     "page": 31,
+     "type": "text",
+     "label": ""
+    }
+   ],
+   "answer_ok": true,
+   "source_ok": true,
+   "seconds": 13.5,
+   "retrieved": [
+    "text p31",
+    "Table 6.2.1 p31",
+    "text p30",
+    "text p31",
+    "text p21",
+    "text p29"
+   ],
+   "calculations": [],
+   "usage": {
+    "queue_time": 0.320503902,
+    "prompt_tokens": 1503,
+    "prompt_time": 0.179661164,
+    "completion_tokens": 256,
+    "completion_time": 0.542974145,
+    "total_tokens": 1759,
+    "total_time": 0.722635309,
+    "completion_tokens_details": {
+     "reasoning_tokens": 190
+    }
+   }
+  }
+ ]
+}

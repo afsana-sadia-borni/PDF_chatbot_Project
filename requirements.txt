@@ -1,0 +1,11 @@
+# Python 3.10+
+pymupdf>=1.24          # PDF text, word positions, drawings, page rendering
+fastapi>=0.110
+uvicorn[standard]>=0.29
+faiss-cpu>=1.8         # vector store
+onnxruntime>=1.17      # runs the MiniLM embedding model (no PyTorch needed)
+tokenizers>=0.15
+numpy>=1.26
+httpx>=0.27            # LLM HTTP calls
+python-dotenv>=1.0
+pytest>=8.0
